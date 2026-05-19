@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvBookingTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="@string/book_your_slot"
+        android:textColor="@color/text_green"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/etBookingName"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="48dp"
+        android:background="@drawable/splash_gradient"
+        android:hint="@string/your_name_hint"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvBookingTitle" />
+
+    <EditText
+        android:id="@+id/etBookingVehicle"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/splash_gradient"
+        android:hint="@string/vehicle_number_hint"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@id/etBookingName" />
+
+    <EditText
+        android:id="@+id/etBookingTime"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/splash_gradient"
+        android:hint="@string/slot_time_hint"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@id/etBookingVehicle" />
+
+    <Button
+        android:id="@+id/btnBookNow"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="@color/text_green"
+        android:text="@string/book_now"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        app:cornerRadius="8dp"
+        app:layout_constraintTop_toBottomOf="@id/etBookingTime" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

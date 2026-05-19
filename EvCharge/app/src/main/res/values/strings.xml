@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">Ev Charge</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_app_name">EV-Grama Charge</string>
+    <string name="splash_tagline">Charge Your Future</string>
+    <string name="internship_label">INTERNSHIP PROJECT</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Login to your EV account</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="dont_have_account_link">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Signup Screen -->
+    <string name="signup_title">Create Account</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="signup_button">Sign Up</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">Welcome to</string>
+    <string name="home_app_name">EV-Grama Charge</string>
+    <string name="home_find_stations">Find EV Stations</string>
+    <string name="home_book_slot">Book Slot</string>
+    <string name="home_logout">Logout</string>
+
+    <!-- Station Screen -->
+    <string name="nearby_stations_title">Nearby EV Charging Stations</string>
+    <string name="back_button">Back</string>
+    <string name="station_select">Select</string>
+
+    <!-- Booking Screen -->
+    <string name="book_your_slot">Book Your Slot</string>
+    <string name="your_name_hint">Your Name</string>
+    <string name="vehicle_number_hint">Vehicle Number</string>
+    <string name="slot_time_hint">Slot Time (e.g. 10:00 AM)</string>
+    <string name="book_now">Book Now</string>
+
+    <!-- Payment Screen -->
+    <string name="payment_summary">Payment Summary</string>
+    <string name="select_payment_method">Select Payment Method</string>
+    <string name="payment_method_card">Credit / Debit Card</string>
+    <string name="payment_method_upi">Google Pay / UPI</string>
+    <string name="payment_method_netbanking">Net Banking</string>
+    <string name="confirm_payment">Confirm Payment</string>
+
+    <!-- Charging Status -->
+    <string name="charging_in_progress">Charging in Progress</string>
+    <string name="charging_complete">Charging Complete!</string>
+    <string name="charging_fast_label">Fast Charging...</string>
+    <string name="done_button">Done</string>
+
+    <!-- Profile & Settings -->
+    <string name="account_settings">Account Settings</string>
+    <string name="my_vehicles">My Vehicles</string>
+    <string name="payment_methods">Payment Methods</string>
+    <string name="transaction_history">Transaction History</string>
+    <string name="logout_button">Logout</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="settings">Settings</string>
+
+    <!-- History & Vehicles -->
+    <string name="my_bookings_title">My Bookings</string>
+    <string name="no_bookings_found">No bookings found</string>
+    <string name="my_vehicles_title">My Vehicles</string>
+    <string name="add_vehicle">Add Vehicle</string>
+
+    <!-- Common & Other -->
+    <string name="error_empty_fields">Please enter all details</string>
+    <string name="station_detail_directions">Directions</string>
+    <string name="station_detail_pricing">Pricing</string>
+    <string name="station_detail_description">Description</string>
+    <string name="station_detail_reviews">User Reviews</string>
+    <string name="station_detail_book">Book This Slot</string>
+    <string name="wallet_balance">Wallet Balance</string>
+    <string name="add_money">Add Money</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="support_chat">Support Chat</string>
+    <string name="type_message">Type a message...</string>
+    <string name="send">Send</string>
+    <string name="settings_title">Settings</string>
+    <string name="push_notifications">Push Notifications</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="location_services">Location Services</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_service">Terms of Service</string>
+    <string name="align_qr_frame">Align QR code within frame</string>
+    <string name="simulate_scan_success">Simulate Scan Success</string>
+    <string name="filter_fast_dc">Fast DC</string>
+    <string name="filter_type_2">Type 2</string>
+</resources>

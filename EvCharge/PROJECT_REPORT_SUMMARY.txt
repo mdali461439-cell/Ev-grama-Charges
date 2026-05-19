@@ -1,0 +1,31 @@
+EV CHARGE - INTERNSHIP PROJECT SUMMARY
+
+1. PROJECT OVERVIEW
+A professional Android application for Electric Vehicle (EV) users to locate charging stations, book slots, and manage payments.
+
+2. KEY FEATURES (TECHNICAL TALKING POINTS)
+- User Authentication: Secure Login/Signup with persistent session management (SharedPreferences).
+- Home Dashboard: High-impact Material Design 3 UI with dynamic battery status.
+- Station Discovery: Searchable and filterable RecyclerView list (Fast DC, Type 2 filters).
+- Interactive Map: Google Maps API integration with live user location tracking.
+- Hardware Integration: QR Code Scanner using CameraX and Google ML Kit for instant station identification.
+- Transaction Flow: Razorpay Payment Gateway integration (SDK level).
+- Real-time Animation: Custom threaded ProgressBar for charging simulation.
+- Account Management: Wallet system (Add funds), Vehicle Fleet registry, and Booking History.
+
+3. TECH STACK
+- Language: Kotlin (Modern, Type-safe)
+- UI: XML with Material Components 3
+- Architecture: Repository Pattern with Singleton data management
+- Hardware: CameraX, GPS/Location Services
+- APIs/SDKs: Google Maps SDK, Razorpay Checkout, ML Kit Barcode Scanning
+
+4. HOW TO DEMO
+1. Start App -> Splash Screen (2s) -> Login/Signup.
+2. Dashboard -> Observe initial battery (85%).
+3. Find Station -> Use Search/Filters -> View Details -> Click Directions (Open Google Maps).
+4. Book Slot -> Select Vehicle from dropdown -> Proceed to Payment.
+5. Payment -> Confirm -> Observe Animation (0% to 100%).
+6. Finish -> Return Home -> Observe battery is now 100%.
+7. Use the "Scan QR" FAB to demonstrate Camera usage.
+8. Go to Profile -> Wallet -> Demonstrate adding money logic.
